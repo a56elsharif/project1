@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Courses</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #2c3e50, #4ca1af);
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      display: flex;
+      color: #333;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      padding: 20px;
+      min-height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 25px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #fff;
+      padding: 12px;
+      margin: 8px 0;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Main Content */
+    .content {
+      margin-left: 240px; /* space for sidebar */
+      padding: 20px;
+      flex: 1;
+    }
+
+    h1 {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 30px;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .teacher {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 15px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 5px 10px 5px 0;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      text-decoration: none;
+      color: #fff;
+      background: #4ca1af;
+      transition: background 0.3s;
+    }
+
+    .links a:hover {
+      background: #2c3e50;
+    }
+
+    .notes {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #444;
+    }
+  </style>
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2><h2> <a href="stuDash.html"><i class="fa fa-sign-out"></i>👨‍🎓 Trainingee</a></h2></h2>
+    <a href="HomePage.html"><i class="fa fa-home"></i> Home</a>
+    <a href="courses.html"><i class="fa fa-book"></i> My Courses</a>
+    <a href="assignments.html"><i class="fa fa-tasks"></i> Assignments</a>
+    <a href="grades.html"><i class="fa fa-graduation-cap"></i> Grades</a>
+    <a href="notific.html"><i class="fa fa-bell"></i> Notifications</a>
+    <a href="logForm.html"><i class="fa fa-sign-out"></i> Logout</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <h1>📖 My Courses</h1>
+
+    <div class="courses">
+      <div class="card">
+        <h2>Programming Fundamentals</h2>
+        <div class="teacher">Dr. Ahmed Hassan</div>
+        <div class="links">
+          <a href="#">📄 PDF</a>
+          <a href="#">📊 PPT</a>
+          <a href="#">📝 Word</a>
+          <a href="#">🎥 Zoom</a>
+        </div>
+        <div class="notes">Introduction to C++ and basic algorithms.</div>
+      </div>
+
+      <div class="card">
+        <h2>Database Systems</h2>
+        <div class="teacher">Dr. Sarah Ali</div>
+        <div class="links">
+          <a href="#">📄 PDF</a>
+          <a href="#">📊 PPT</a>
+          <a href="#">📝 Word</a>
+          <a href="#">🎥 Google Meet</a>
+        </div>
+        <div class="notes">SQL basics, ER diagrams, normalization.</div>
+      </div>
+
+      <div class="card">
+        <h2>Computer Networks</h2>
+        <div class="teacher">Dr. Omar Khaled</div>
+        <div class="links">
+          <a href="#">📄 PDF</a>
+          <a href="#">📊 PPT</a>
+          <a href="#">📝 Word</a>
+          <a href="#">🎥 MS Teams</a>
+        </div>
+        <div class="notes">OSI model, IP addressing, routing.</div>
+      </div>
+
+      <div class="card">
+        <h2>Web Development</h2>
+        <div class="teacher">Prof. Mona Fathy</div>
+        <div class="links">
+          <a href="#">📄 PDF</a>
+          <a href="#">📊 PPT</a>
+          <a href="#">📝 Word</a>
+          <a href="#">🎥 Zoom</a>
+        </div>
+        <div class="notes">HTML, CSS, JavaScript basics.</div>
+      </div>
+
+      <div class="card">
+        <h2>Operating Systems</h2>
+        <div class="teacher">Dr. Karim Adel</div>
+        <div class="links">
+          <a href="#">📄 PDF</a>
+          <a href="#">📊 PPT</a>
+          <a href="#">📝 Word</a>
+          <a href="#">🎥 Google Meet</a>
+        </div>
+        <div class="notes">Processes, threads, memory management.</div>
+      </div>
+
+      <div class="card">
+        <h2>Artificial Intelligence</h2>
+        <div class="teacher">Dr. Layla Samir</div>
+        <div class="links">
+          <a href="#">📄 PDF</a>
+          <a href="#">📊 PPT</a>
+          <a href="#">📝 Word</a>
+          <a href="#">🎥 MS Teams</a>
+        </div>
+        <div class="notes">Machine learning basics, search algorithms.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

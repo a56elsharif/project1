@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <style>
+    /* General Style */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #2c3e50, #4ca1af);
+      color: #333;
+      display: flex;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      padding: 20px;
+      min-height: 100vh;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #fff;
+      padding: 12px;
+      margin: 8px 0;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+
+    /* Main Content */
+    .container {
+      flex: 1;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 30px;
+    }
+
+    /* Cards */
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .card p, 
+    .card li {
+      color: #555;
+      font-size: 15px;
+    }
+  </style>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2><h2> <a href="stuDash.html"><i class="fa fa-sign-out"></i>👨‍🎓Trainingee</a></h2></h2>
+
+    <a href="HomePage.html"><i class="fa fa-home"></i> Home</a>
+    <a href="courses.html"><i class="fa fa-book"></i> My Courses</a>
+    <a href="assignments.html"><i class="fa fa-tasks"></i> Assignments</a>
+    <a href="grades.html"><i class="fa fa-graduation-cap"></i> Grades</a>
+    <a href="notific.html"><i class="fa fa-bell"></i> Notifications</a>
+  <a href="logForm.html"><i class="fa fa-sign-out"></i> Logout</a>
+  </div>
+  <!-- Content -->
+  <div class="container">
+    <h2>🏠 Home Page</h2>
+
+    <!-- Profile -->
+    <div class="card">
+      <h3>👤 Profile</h3>
+      <p><strong>Name:</strong> Ahmed Ali</p>
+      <p><strong>Student ID:</strong> 2025001</p>
+    </div>
+
+    <!-- Activities -->
+    <div class="card">
+      <h3>⏰ Recent Activities</h3>
+      <ul>
+        <li>Submitted Math Assignment</li>
+        <li>Notification: Physics lecture tomorrow</li>
+      </ul>
+    </div>
+
+    <!-- Schedule -->
+    <div class="card">
+      <h3>📅 Today's Schedule</h3>
+      <p>10:00 AM - Math Lecture</p>
+      <p>1:00 PM - Computer Science Lecture</p>
+    </div>
+  </div>
+</body>
+</html>

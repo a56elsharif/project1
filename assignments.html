@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignments</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #2c3e50, #4ca1af);
+      color: #333;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      padding: 20px;
+      min-height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 25px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #fff;
+      padding: 12px;
+      margin: 8px 0;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Main container */
+    .container {
+      margin-left: 240px;
+      max-width: 1000px;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    .assignment {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 12px 0;
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .assignment:last-child {
+      border-bottom: none;
+    }
+
+    .status {
+      font-size: 14px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      color: #fff;
+    }
+
+    .status.pending { background: #f39c12; }
+    .status.submitted { background: #27ae60; }
+    .status.missed { background: #e74c3c; }
+
+    .upload-btn {
+      background: linear-gradient(135deg, #6c63ff, #74ebd5);
+      border: none;
+      padding: 8px 15px;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .upload-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+      }
+      .container {
+        margin-left: 0;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2> <a href="stuDash.html"><i class="fa fa-sign-out"></i>👨‍🎓Trainingee</a></h2>
+    <a href="HomePage.html"><i class="fa fa-home"></i> Home</a>
+    <a href="courses.html"><i class="fa fa-book"></i> My Courses</a>
+    <a href="assignments.html"><i class="fa fa-tasks"></i> Assignments</a>
+    <a href="grades.html"><i class="fa fa-graduation-cap"></i> Grades</a>
+    <a href="notific.html"><i class="fa fa-bell"></i> Notifications</a>
+   <a href="logForm.html"><i class="fa fa-sign-out"></i> Logout</a>
+  </div>
+
+  <!-- Main content -->
+  <div class="container">
+    <h2>📝 Assignments</h2>
+
+    <div class="card">
+      <h3>Assignment List</h3>
+
+      <div class="assignment">
+        <span>Math Assignment 1</span>
+        <span class="status pending">Pending</span>
+        <button class="upload-btn">Upload</button>
+      </div>
+
+      <div class="assignment">
+        <span>Computer Networks Lab</span>
+        <span class="status submitted">Submitted</span>
+        <button class="upload-btn">Re-upload</button>
+      </div>
+
+      <div class="assignment">
+        <span>Database Project</span>
+        <span class="status missed">Missed</span>
+        <button class="upload-btn">Upload</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #2c3e50, #4ca1af);
+      color: #333;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      padding: 20px;
+      min-height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 25px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #fff;
+      padding: 12px;
+      margin: 8px 0;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Notifications container */
+    .container {
+      margin-left: 240px;
+      padding: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .notification {
+      padding: 12px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .notification:last-child {
+      border-bottom: none;
+    }
+
+    .notification strong {
+      color: #2c3e50;
+    }
+
+    /* زرار الشات */
+    .chat-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #4ca1af;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      font-size: 24px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+
+    /* صندوق الشات */
+    .chat-popup {
+      display: none;
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      width: 320px;
+      height: 400px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      overflow: hidden;
+      flex-direction: column;
+      z-index: 1000;
+    }
+
+    .chat-header {
+      background: #4ca1af;
+      color: #fff;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: bold;
+    }
+
+    .chat-messages {
+      flex: 1;
+      padding: 10px;
+      background: url("https://www.transparenttextures.com/patterns/cubes.png");
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .message {
+      margin: 8px 0;
+      padding: 10px 15px;
+      border-radius: 18px;
+      max-width: 70%;
+      font-size: 14px;
+    }
+
+    .message.me {
+      background: #4ca1af;
+      color: #fff;
+      align-self: flex-end;
+      border-bottom-right-radius: 5px;
+    }
+
+    .message.other {
+      background: #e5e5ea;
+      align-self: flex-start;
+      border-bottom-left-radius: 5px;
+    }
+
+    .chat-input {
+      display: flex;
+      padding: 10px;
+      border-top: 1px solid #ddd;
+      background: #fff;
+    }
+
+    .chat-input input {
+      flex: 1;
+      padding: 8px 12px;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+    }
+
+    .chat-input button {
+      margin-left: 8px;
+      background: #4ca1af;
+      border: none;
+      color: #fff;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2><h2><h2> <a href="stuDash.html"><i class="fa fa-sign-out"></i>👨‍🎓Trainingee</a></h2></h2></h2>
+    <a href="HomePage.html"><i class="fa fa-home"></i> Home</a>
+    <a href="courses.html"><i class="fa fa-book"></i> My Courses</a>
+    <a href="assignments.html"><i class="fa fa-tasks"></i> Assignments</a>
+    <a href="grades.html"><i class="fa fa-graduation-cap"></i> Grades</a>
+    <a href="notifications.html"><i class="fa fa-bell"></i> Notifications</a>
+    <a href="login.html"><i class="fa fa-sign-out"></i> Logout</a>
+  </div>
+
+  <!-- Notifications -->
+  <div class="container">
+    <h2>🔔 Notifications</h2>
+
+    <div class="card">
+      <div class="notification"><strong>Dr. Mohamed</strong> posted new assignment: <em>Database Project</em></div>
+      <div class="notification"><strong>Admin</strong> announced: <em>System maintenance at 10 PM</em></div>
+      <div class="notification"><strong>Dr. Sara</strong> updated grades for <em>Networks Lab</em></div>
+      <div class="notification"><strong>Ahmed Ali</strong> sent you a message</div>
+    </div>
+  </div>
+
+  <!-- زرار الشات -->
+  <button class="chat-btn" onclick="toggleChat()">
+    <i class="fa fa-comments"></i>
+  </button>
+
+  <!-- صندوق الشات -->
+  <div class="chat-popup" id="chatPopup">
+    <div class="chat-header">
+      Chat with Dr. Mohamed
+      <span style="cursor:pointer;" onclick="toggleChat()">❌</span>
+    </div>
+    <div class="chat-messages">
+      <div class="message other">Hello Ahmed, did you finish your homework?</div>
+      <div class="message me">Almost done, I’ll submit it tonight.</div>
+      <div class="message other">Perfect 👍</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" placeholder="Type a message...">
+      <button><i class="fa fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <script>
+    function toggleChat() {
+      let chat = document.getElementById("chatPopup");
+      chat.style.display = chat.style.display === "flex" ? "none" : "flex";
+    }
+  </script>
+
+</body>
+</html>

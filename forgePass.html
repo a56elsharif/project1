@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>هل نسيت كلمة المرور؟</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --main-bg: linear-gradient(135deg, #2c3e50, #4ca1af);
+      --btn-color: #6c63ff;
+      --btn-hover: #574bdb;
+      --text-dark: #333;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--main-bg);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      padding: 40px 30px;
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .card h2 {
+      margin-bottom: 20px;
+      color: var(--text-dark);
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .field {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .field input:focus {
+      outline: none;
+      border-color: var(--btn-color);
+      box-shadow: 0 0 4px rgba(108, 99, 255, 0.4);
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #resetBtn {
+      background: var(--btn-color);
+      color: #fff;
+    }
+
+    #resetBtn:hover {
+      background: var(--btn-hover);
+    }
+
+    .back-link {
+      margin-top: 15px;
+      display: block;
+      font-size: 14px;
+      color: var(--btn-color);
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>هل نسيت كلمة المرور؟</h2>
+    <p>ادخل بريدك الإلكتروني لإرسال رابط استرجاع كلمة المرور.</p>
+
+    <form>
+      <div class="field">
+        <label for="email">enter your email</label>
+        <input type="email" id="email" placeholder="example@mail.com" required>
+      </div>
+      <button type="submit" id="resetBtn" class="btn">إرسال رابط الاسترجاع</button>
+    </form>
+
+    <a href="logForm.html" class="back-link">العودة لتسجيل الدخول</a>
+  </div>
+
+</body>
+</html>

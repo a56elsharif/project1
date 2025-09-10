@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <title>login </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --main-bg: linear-gradient(135deg, #2c3e50, #4ca1af);
+      --btn-color: #6c63ff;
+      --btn-hover: #574bdb;
+      --fb-color: #1877f2;
+      --text-dark: #333;
+      --text-light: #fff;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f5f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      width: 850px;
+      height: 520px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+    }
+
+    /* login */
+    .login-box {
+      flex: 1;
+      padding: 50px 40px;
+      background: #fff;
+      color: var(--text-dark);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .login-box h2 {
+      margin-bottom: 30px;
+      color: var(--text-dark);
+    }
+
+    .tabs {
+      display: flex;
+      margin-bottom: 20px;
+      gap: 10px;
+    }
+
+    .tabs button {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      cursor: pointer;
+      font-weight: 600;
+      background: #f9f9f9;
+      color: var(--text-dark);
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .tabs button.active {
+      background: var(--btn-color);
+      color: #fff;
+      border: none;
+    }
+
+    .field {
+      margin-bottom: 20px;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      background: #fff;
+      color: var(--text-dark);
+      font-size: 14px;
+    }
+
+    .field input::placeholder {
+      color: #999;
+    }
+
+    .field input:focus {
+      outline: none;
+      border-color: var(--btn-color);
+      box-shadow: 0 0 4px rgba(108, 99, 255, 0.4);
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    #loginBtn {
+      background: var(--btn-color);
+      color: #fff;
+    }
+
+    #loginBtn:hover {
+      background: var(--btn-hover);
+    }
+
+    /* social */
+    .social-login {
+      margin-top: 15px;
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .social-login a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .social-login a.facebook {
+      background: var(--fb-color);
+    }
+
+    .social-login a.email {
+      background: #333;
+    }
+
+    .social-login a:hover {
+      opacity: 0.85;
+      transform: translateY(-2px);
+    }
+
+    /* links */
+    .extra-links {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .extra-links a {
+      color: var(--btn-color);
+      text-decoration: none;
+      font-weight: 500;
+      margin: 0 5px;
+    }
+
+    .extra-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* right */
+    .right-box {
+      flex: 1;
+      background: var(--main-bg);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .right-box h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .right-box p {
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- login part -->
+    <div class="login-box">
+      <h2>Welcome Back</h2>
+
+      <div class="tabs">
+        <button class="active" id="adminTab">Admin Login</button>
+        <button id="studentTab">Student Login</button>
+      </div>
+
+      <form id="loginForm">
+        <div class="field">
+          <input type="text" id="username" placeholder="Username or Email" required>
+        </div>
+
+        <div class="field">
+          <input type="password" id="password" placeholder="Password" required>
+        </div>
+
+        <a href="stuDash.html"  id="loginBtn" class="btn">Sign In</a>
+         
+        <!-- social -->
+        <div class="social-login">
+          <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="email"><i class="fa fa-envelope"></i></a>
+        </div>
+
+        <!-- links -->
+        <div class="extra-links">
+          <a href="RegisForm.html">Create an account</a>
+          <pre></pre>
+          <a href="forgePass.html">Did you forget the password?</a>
+        </div>
+      </form>
+    </div>
+
+    <!-- right box -->
+    <div class="right-box">
+      <h1>Trainingee</h1>
+      <p>Student Management System</p>
+    </div>
+  </div>
+
+ <script>
+  function loginUser() {
+    let user = document.getElementById("username").value.trim();
+    let pass = document.getElementById("password").value.trim();
+
+    // لو الحقول فاضية
+    if (user === "" || pass === "") {
+      alert("⚠️ من فضلك املأ جميع الحقول!");
+      return false;
+    }
+
+    // بيانات تسجيل دخول تجريبية
+    if (user === "student" && pass === "1234") {
+      window.location.href = "stuDash.html";
+      return false;
+    } else {
+      alert("❌ اسم المستخدم أو كلمة المرور غير صحيحة!");
+      return false;
+    }
+  }
+</script>
+
+
+</body>
+</html>
